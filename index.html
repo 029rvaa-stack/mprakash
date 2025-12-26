@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>M. Prakash Institute | Student Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f4f7fb;
+}
+
+/* Top Bar */
+.top-bar {
+    background: #e8fbff;
+    padding: 6px 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Header */
+.header {
+    background: #fff8e8;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 80px;
+}
+
+.nav {
+    display: flex;
+    gap: 10px;
+}
+
+.nav a {
+    background: #4da3ff;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Login Section */
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+}
+
+.login-box {
+    background: white;
+    width: 100%;
+    max-width: 380px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.login-box p {
+    text-align: center;
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    background: #0d6efd;
+    border: none;
+    color: white;
+    font-size: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0b5ed7;
+}
+
+/* Mobile Friendly */
+@media (max-width: 500px) {
+    .nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logo img {
+        width: 65px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="top-bar">
+    Phones: 9975297297, 9822025907 | Locate us on Google Map
+</div>
+
+<div class="header">
+    <div class="logo">
+        <img src="img/1.png" alt="Institute Logo">
+    </div>
+
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Why Join MPI</a>
+    </div>
+</div>
+
+<div class="container">
+    <div class="login-box">
+        <h2>Student Login</h2>
+        <p>Enter your Name, Surname, Login ID and Password to view your test results</p>
+
+        <form action="dashboard.html">
+
+            <div class="form-group">
+                <label>Name:</label>
+                <input type="text" placeholder="Enter your First Name">
+            </div>
+
+            <div class="form-group">
+                <label>Surname:</label>
+                <input type="text" placeholder="Enter your Surname">
+            </div>
+
+            <div class="form-group">
+                <label>Login ID:</label>
+                <input type="text" placeholder="Enter your Login ID">
+            </div>
+
+            <div class="form-group">
+                <label>Password:</label>
+                <input type="password" placeholder="Enter your Password">
+            </div>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
